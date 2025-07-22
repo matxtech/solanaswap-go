@@ -15,7 +15,7 @@ Parses a Solana transaction and extracts the swap info, supports multiple AMMs. 
 To install the solanaswap-go package, use the following command:
 
 ```bash
-go get github.com/franco-bianco/solanaswap-go
+go get github.com/matxtech/solanaswap-go
 ```
 
 ## Usage
