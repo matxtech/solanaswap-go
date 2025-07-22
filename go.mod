@@ -2,6 +2,7 @@ module github.com/matxtech/solanaswap-go
 
 go 1.23.2
 
+
 require (
 	github.com/gagliardetto/binary v0.8.0
 	github.com/gagliardetto/solana-go v1.13.0
